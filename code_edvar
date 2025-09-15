@@ -1,0 +1,985 @@
+#---------------------------escolha do pokemon----------------------------------
+def esc_nome_base():
+    print("Você acorda na sua cama no dia do seu aniversário de 15 anos")
+
+def esc_nome_pergunta():
+    nome = input("O inicio da sua jornada como um treinador pokemon, sua mãe te dá um abraço e um feliz aniversário com um bolo escrito: (seu nome->)")
+    print("\n Mãe: Parabéns ", nome, "!!!", "o professor já tá te esperando la em baixo, e com uma surpresa!!! \n")
+    print("\n Professor: bom dia criança, você está pronto para o grande dia ? É claro que está!!! Então escolha bem: ")
+    return nome
+
+def esc_nome():
+    esc_nome_base()
+    return esc_nome_pergunta()
+
+
+def esc_pokemon_base():
+    print("\n Escolha seu Pokémon inicial:")
+    print("1 - Charmander")
+    print("2 - Squirtle")
+    print("3 - Bulbasauro")
+
+def esc_pokemon_pergunta():
+    escolha = input("\nDecida com cuidado: \n")
+    if escolha == "1":
+        return "Charmander"
+    elif escolha == "2":
+        return "Squirtle"
+    elif escolha == "3":
+        return "Bulbassauro"
+    else:
+        print("\n Inválido, voltando para a pergunta... \n")
+        esc_pokemon_base()
+        return esc_pokemon_pergunta()
+
+def esc_pokemon():
+    esc_pokemon_base()
+    return esc_pokemon_pergunta()
+#escolha do pokemonFim.........................................................
+
+
+#escolha de caminho ginasio1:
+def esc_caminho_base():
+    print("Professor: Você já está pronto para explorar!")
+    print("\nVocê segue correndo animadíssimo para a floresta...")
+    print("1 - Seguir pelo matagal da esquerda")
+    print("2 - Seguir pelo matagal da direita")
+
+def esc_caminho_pergunta():
+    escolha = input("Qual caminho você escolhe? ")
+
+    if escolha == "1":
+        print("\nVocê foi pela esquerda...")
+        caminho_esquerda()
+    elif escolha == "2":
+        print("\nVocê foi pela direita...")
+        caminho_direita()
+    else:
+        print("\nInválido, voltando para a pergunta...")
+        esc_caminho_base()
+        esc_caminho_pergunta()
+
+def esc_caminho():
+    esc_caminho_base()
+    esc_caminho_pergunta()
+
+
+# -----Caminho da Esquerda-----
+def caminho_esquerda_base():
+    print("1 - Ir direto para o ginásio!!!")
+    print("2 - Explorar mais um pouco")
+
+def caminho_esquerda_pergunta():
+    opcao = input("Escolha: ")
+    if opcao == "1":
+        print("\nVocê segue para o ginásio!")
+    elif opcao == "2":
+        print("\n Você encontra seus velhos amigos de infância e se despede deles...")
+        print("\n após isso, você segue para o ginásio...")
+    else:
+        print("\n Inválido, voltando para a pergunta...")
+        caminho_esquerda_base()
+        caminho_esquerda_pergunta()
+
+def caminho_esquerda():
+    caminho_esquerda_base()
+    caminho_esquerda_pergunta()
+
+
+# -----Caminho da Direita-----
+def caminho_direita_base():
+    print("1 - Ir direto para o ginásio!!!")
+    print("2 - Explorar mais um pouco")
+
+def caminho_direita_pergunta():
+    opcao = input("Escolha: ")
+    if opcao == "1":
+        print("\nVocê segue para o ginásio!")
+    elif opcao == "2":
+        print("\n Você encontra pokemons selvagens fortes demais... ")
+        print("\n após isso, você segue para o ginásio...")
+    else:
+        print("\n Inválido, voltando para a pergunta...")
+        caminho_direita_base()
+        caminho_direita_pergunta()
+
+def caminho_direita():
+    caminho_direita_base()
+    caminho_direita_pergunta()
+
+
+# Execução do programa
+player = esc_nome()
+pokemon = esc_pokemon()
+print("Parabéns,", player, "seu pokemon inicial é:", pokemon)
+esc_caminho()
+
+
+print("\nDESAFIO DO PRIMEIRO GINÁSIO")
+print("\nescolha a opção certa")
+
+#-------------------desafio do ginasio1 pergunta1-------------------------------
+def pergunta_brock_base():
+    print("\nPergunta 1: qual o tipo de pokemon o Brock usa ?")
+    print("1 - Fogo")
+    print("2 - Pedra")
+    print("3 - Grama")
+
+
+def pergunta_brock_pergunta():
+    resposta = input("Escolha: ")
+
+    if resposta == "2":
+        print("\nCORRETO!!! próximo nível...")
+        #ganha
+
+
+    elif resposta == "1":
+        print("\nNão foi dessa vez...")
+        print("tente outra vez!\n")
+        pergunta_brock()
+    elif resposta == "3":
+        print("\nNão foi dessa vez...")
+        print("tente outra vez!\n")
+        pergunta_brock()
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        pergunta_brock()
+
+def pergunta_brock():
+    pergunta_brock_base()
+    pergunta_brock_pergunta()
+
+pergunta_brock()
+
+#------------------------desafio do ginasio1 pergunta2--------------------------
+def pergunta_brock_base2():
+    print("\nPergunta 1: qual o tipo do Onix ?")
+    print("1 - Metal")
+    print("2 - Lutador")
+    print("3 - Terrestre")
+
+
+def pergunta_brock_pergunta2():
+    resposta = input("Escolha: ")
+
+    if resposta == "3":
+        print("\n Você conseguiu!!!, seguindo para a batalha contra Brock...\n")
+        #ganha
+
+
+    elif resposta == "1":
+        print("\nNão foi dessa vez...")
+        print("tente outra vez!\n")
+        pergunta_brock2()
+    elif resposta == "2":
+        print("\nNão foi dessa vez...")
+        print("tente outra vez!\n")
+        pergunta_brock2()
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        pergunta_brock2()
+
+
+def pergunta_brock2():
+    pergunta_brock_base2()
+    pergunta_brock_pergunta2()
+
+pergunta_brock2()
+
+print("\n Brock lança um Dugtrio!!!\n")
+print("\n Escolha o ataque: \n")
+
+# --------------------------Batalha_Dugtrio-------------------------------------
+
+#Charmander:
+def batalha_charmander_base():
+    print("\nEscolha o ataque de Charmander:")
+    print("1 - (Fogo): Brasa")
+    print("2 - (Normal): Investida")
+
+def batalha_charmander_pergunta():
+    ataque = input("Escolha: ")
+    if ataque == "1":
+        print("\nBrasa foi efetivo!")
+        print("\nO Dugtrio de Brock é derrotado!!!")
+    elif ataque == "2":
+        print("\nInvestida não foi efetiva...")
+        print("Tente novamente!\n")
+        batalha_charmander()
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        batalha_charmander()
+
+def batalha_charmander():
+    batalha_charmander_base()
+    batalha_charmander_pergunta()
+#CharmanderFim
+
+
+#Squirtle:
+def batalha_squirtle_base():
+    print("\nEscolha o ataque de Squirtle:")
+    print("1 - (Água): Bolha")
+    print("2 - (Normal): Investida")
+
+def batalha_squirtle_pergunta():
+    ataque = input("Escolha: ")
+    if ataque == "1":
+        print("\nBolha foi efetivo!")
+        print("\nO Dugtrio de Brock é derrotado!!!")
+    elif ataque == "2":
+        print("\nInvestida não foi efetiva...")
+        print("Tente novamente!\n")
+        batalha_squirtle()
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        batalha_squirtle()
+
+def batalha_squirtle():
+    batalha_squirtle_base()
+    batalha_squirtle_pergunta()
+#SquirtleFim
+
+
+#Bulbassauro:
+def batalha_bulbasauro_base():
+    print("\nEscolha o ataque de Bulbassauro:")
+    print("1 - (Grama): Chicote de Vinha")
+    print("2 - (Normal): Investida")
+
+def batalha_bulbasauro_pergunta():
+    ataque = input("Escolha: ")
+    if ataque == "1":
+        print("\nChicote de Vinha foi super efetivo!")
+        print("\nO Dugtrio de Brock é derrotado!!!")
+    elif ataque == "2":
+        print("\nInvestida não foi efetiva...")
+        print("Tente novamente!\n")
+        batalha_bulbasauro()
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        batalha_bulbasauro()
+
+def batalha_bulbasauro():
+    batalha_bulbasauro_base()
+    batalha_bulbasauro_pergunta()
+#BulbasauroFim
+
+
+if pokemon == "Charmander":
+    batalha_charmander()
+elif pokemon == "Squirtle":
+    batalha_squirtle()
+elif pokemon == "Bulbassauro":
+    batalha_bulbasauro()
+#Batalha_DugtrioFim.............................................................
+
+print("\nBrock aplaude e lhe entrega a insignia de pedra")
+print("Sua primeira de muitas!!!")
+
+print("\nApós o ginásio, você encontra o professor novamente...\n")
+print("\nProfessor: parabéns pela vitória jovem!!!, agora cuidado... você já ouviu falar na equipe Rocket ?\n")
+
+def pergunta_prof_base():
+    print("1 - Sim")
+    print("2 - Não")
+
+def pergunta_prof_R():
+    escolha = input("Escolha: ")
+
+    if escolha == "1":
+        print("\nVocê: Sim, eles são perigosos!")
+        print("\nProfessor: Isso mesmo, então tome cuidado criança!")
+
+    elif escolha == "2":
+        print("\nProfessor: Então Ainda bem que vim aqui, eles são um grupo maligno que rouba pokemons!")
+        print("Professor: Então tome muito cuidado explorando por ai!")
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        pergunta_prof()
+
+def pergunta_prof():
+    pergunta_prof_base()
+    pergunta_prof_R()
+
+pergunta_prof()
+
+print("\nVocê segue viagem para o próximo ginásio...\n")
+
+#escolha de caminho ginasio2:
+def esc_caminho_base2():
+    print("\nVoce vê praias lindas no caminho! e decide dar uma olhada...")
+    print("1 - Seguir pela bacia de areia esquerda")
+    print("2 - Seguir pela bacia de areia da direita")
+
+def esc_caminho_pergunta2():
+    escolha = input("Qual você escolhe? ")
+
+    if escolha == "1":
+        print("\nVocê foi pela esquerda...")
+        caminho_esquerda2()
+    elif escolha == "2":
+        print("\nVocê foi pela direita...")
+        caminho_direita2()
+    else:
+        print("\nInválido, voltando para a pergunta...")
+        esc_caminho_base2()
+        esc_caminho_pergunta2()
+
+def esc_caminho2():
+    esc_caminho_base2()
+    esc_caminho_pergunta2()
+
+
+# -----Esquerda-----
+def bacia_esquerda_base():
+    print("1 - Ir direto para o segundo ginásio!!!")
+    print("2 - Explorar mais um pouco")
+
+def bacia_esquerda_pergunta():
+    opcao = input("Escolha: ")
+    if opcao == "1":
+        print("\nVocê chega no segundo ginásio!")
+    elif opcao == "2":
+        print("\n Você vê de longe um grupo de treinadores pokemon suspeitos indo em direção a um lugar estranho...")
+        print("\n Mesmo estranhando a situação, você segue para o ginásio...")
+    else:
+        print("\n Inválido, voltando para a pergunta...")
+        bacia_esquerda_base()
+        bacia_esquerda_pergunta()
+
+def caminho_esquerda2():
+    bacia_esquerda_base()
+    bacia_esquerda_pergunta()
+
+
+# -----Direita-----
+def bacia_direita_base():
+    print("1 - Ir direto para o segundo ginásio!!!")
+    print("2 - Explorar mais um pouco")
+
+def bacia_direita_pergunta():
+    opcao = input("Escolha: ")
+    if opcao == "1":
+        print("\nVocê chega no segundo ginásio!")
+    elif opcao == "2":
+        print("\n Você ouviu um som estranho e alto vindo da outra bacia de areia... ")
+        print("\n Ainda meio assustado, você segue para o ginásio...")
+    else:
+        print("\n Inválido, voltando para a pergunta...")
+        bacia_direita_base()
+        bacia_direita_pergunta()
+
+def bacia_direita():
+    bacia_direita_base()
+    bacia_direita_pergunta()
+
+def caminho_direita2():
+    bacia_direita()
+    
+esc_caminho2()
+
+print("\nDESAFIO DO SEGUNDO GINÁSIO")
+print("\nescolha a opção certa")
+
+#-------------------desafio do ginasio2 pergunta1-------------------------------
+def pergunta_misty_base():
+    print("\nPergunta 1: qual o nome da primeira região de pokemon ?")
+    print("1 - Hoenn")
+    print("2 - Johto")
+    print("3 - Kanto")
+
+
+def pergunta_misty_pergunta():
+    resposta = input("Escolha: ")
+
+    if resposta == "3":
+        print("\nCORRETO!!! próximo nível...")
+        #ganha
+
+
+    elif resposta == "1":
+        print("\nNão foi dessa vez...")
+        print("tente outra vez!\n")
+        pergunta_misty()
+    elif resposta == "2":
+        print("\nNão foi dessa vez...")
+        print("tente outra vez!\n")
+        pergunta_misty()
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        pergunta_misty()
+
+def pergunta_misty():
+    pergunta_misty_base()
+    pergunta_misty_pergunta()
+
+pergunta_misty()
+
+#------------------------desafio do ginasio2 pergunta2--------------------------
+def pergunta_misty_base2():
+    print("\nPergunta 1: qual o nome do(a) primeiro(a) protagonista de pokemon ?")
+    print("1 - Red")
+    print("2 - Ash")
+    print("3 - May")
+
+
+def pergunta_misty_pergunta2():
+    resposta = input("Escolha: ")
+
+    if resposta == "1":
+        print("\n Você conseguiu!!!, seguindo para a batalha contra a Misty...\n")
+        #ganha
+
+    elif resposta == "2":
+        print("\nNão foi dessa vez...")
+        print("tente outra vez!\n")
+        pergunta_misty2()
+    elif resposta == "3":
+        print("\nNão foi dessa vez...")
+        print("tente outra vez!\n")
+        pergunta_misty2()
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        pergunta_misty2()
+
+
+def pergunta_misty2():
+    pergunta_misty_base2()
+    pergunta_misty_pergunta2()
+
+pergunta_misty2()
+
+print("\n Misty lança um Tentacruel!!!\n")
+print("\n Escolha o ataque: \n")
+
+
+# --------------------------Batalha_Tentacruel-------------------------------------
+
+#Charmander:
+def batalha_charmander_base2():
+    print("\nEscolha o ataque de Charmander:")
+    print("1 - (Fogo): Brasa")
+    print("2 - (Normal): Investida")
+
+def batalha_charmander_pergunta2():
+    ataque = input("Escolha: ")
+    if ataque == "1":
+        print("\nBrasa nãa teve efeito algum...")
+        print("Tente novamente!\n")
+        batalha_charmander2()
+    elif ataque == "2":
+        print("\nInvestida foi efetiva!")
+        print("\nO Tentacurel de Misty é derrotado!!!")
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        batalha_charmander2()
+
+def batalha_charmander2():
+    batalha_charmander_base2()
+    batalha_charmander_pergunta2()
+#CharmanderFim
+
+
+#Squirtle:
+def batalha_squirtle_base2():
+    print("\nEscolha o ataque de Squirtle:")
+    print("1 - (Água): Bolha")
+    print("2 - (Normal): Investida")
+
+def batalha_squirtle_pergunta2():
+    ataque = input("Escolha: ")
+    if ataque == "1":
+        print("\nBolha não foi efetivo...")
+        print("Tente novamente!\n")
+        batalha_squirtle2()
+    elif ataque == "2":
+        print("\nInvestida foi efetiva!")
+        print("\nO Tentacurel de Misty é derrotado!!!")
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        batalha_squirtle2()
+
+def batalha_squirtle2():
+    batalha_squirtle_base2()
+    batalha_squirtle_pergunta2()
+#SquirtleFim
+
+
+#Bulbassauro:
+def batalha_bulbasauro_base2():
+    print("\nEscolha o ataque de Bulbassauro:")
+    print("1 - (Grama): Chicote de Vinha")
+    print("2 - (Normal): Investida")
+
+def batalha_bulbasauro_pergunta2():
+    ataque = input("Escolha: ")
+    if ataque == "1":
+        print("\nChicote de Vinha foi super efetivo!!!")
+        print("\nO Tentacurel de Misty é derrotado!!!")
+    elif ataque == "2":
+        print("\nInvestida foi efetiva!")
+        print("\nO Tentacurel de Misty é derrotado!!!")
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        batalha_bulbasauro2()
+
+def batalha_bulbasauro2():
+    batalha_bulbasauro_base2()
+    batalha_bulbasauro_pergunta2()
+#BulbasauroFim
+
+
+if pokemon == "Charmander":
+    batalha_charmander2()
+elif pokemon == "Squirtle":
+    batalha_squirtle2()
+elif pokemon == "Bulbassauro":
+    batalha_bulbasauro2()
+#Batalha_TentacruelFim..........................................................
+
+print("\nMisty fica surpresa! te agradeçe, e lhe entrega a insignia de água\n")
+print("\nSua segunda de muitas!!!")
+
+
+#teste:
+
+print("\nVocê segue pare o terceiro ginásio...")
+print("\nA caminho do terceiro ginásio, um grupo estranho te derruba e rouba seu pokemon !!! eles correm em 2 direções diferentes !!!\n")
+print("\nVocê: Meu pokemon!!!")
+print("Você: Deve ter sido a equipe Rocket!!!!\n")
+
+#-----------------------escolhaRecuperarpokemon---------------------------------
+def esc_caminho_base3():
+    print("1 - Correr atrás dos que foram pela cidade!!!")
+    print("2 - Correr atrás dos que foram pela floresta!!!")
+
+def esc_caminho_pergunta3():
+    escolha = input("ESCOLHA RÁPIDO, eles estão fugindo!!!")
+
+    if escolha == "1":
+        print("\nVocê correu em direção a cidade...")
+        caminho_cidade()
+    elif escolha == "2":
+        print("\nVocê correu em direção a floresta local...")
+        caminho_floresta()
+    else:
+        print("\nInválido, voltando para a pergunta...")
+        esc_caminho_base3()
+        esc_caminho_pergunta3()
+
+def esc_caminho3():
+    esc_caminho_base3()
+    esc_caminho_pergunta3()
+
+
+# -----Caminho da cidade-----
+def caminho_cidade_base():
+    print("\nVocê se depara com uma encrusilhada, na qual eles se separam de novo!")
+    print("1 - Ir pela rua da esquerda!")
+    print("2 - Ir pela rua da direita!")
+
+def caminho_cidade_pergunta():
+    opcao = input("Escolha: ")
+    if opcao == "1":
+        print("\nvocê se perde na cidade grande...")
+        print("\nTente novamente!")
+        caminho_cidade_base()
+        caminho_cidade_pergunta()
+    elif opcao == "2":
+        print("\n Você perde eles de vista, mas encontra rastros levando a uma fábrica estranha e abandonada nos limites da cidade chegando perto na floresta...")
+    else:
+        print("\n Inválido, voltando para a pergunta...")
+        caminho_cidade_base()
+        caminho_cidade_pergunta()
+
+def caminho_cidade():
+    caminho_cidade_base()
+    caminho_cidade_pergunta()
+
+
+# -----Caminho da floresta-----
+def caminho_floresta_base():
+    print("\nEles se separam de novo!")
+    print("1 - Seguir em direção a clareira!")
+    print("2 - Seguir em direção a trilha!")
+
+def caminho_floresta_pergunta():
+    opcao = input("Escolha: ")
+    if opcao == "1":
+        print("\n Você perde eles de vista, mas encontra rastros levando a uma fábrica estranha e abandonada saindo da floresta, perto do fim da cidade...")
+    elif opcao == "2":
+        print("\n Você se perde na mata... ")
+        print("\nTente novamente!")
+        caminho_floresta_base()
+        caminho_floresta_pergunta()
+    else:
+        print("\n Inválido, voltando para a pergunta...")
+        caminho_floresta_base()
+        caminho_floresta_pergunta()
+
+def caminho_floresta():
+    caminho_floresta_base()
+    caminho_floresta_pergunta()
+
+esc_caminho3()
+#escolhaRecuperarpokemonFIM.....................................................
+
+
+#caminhoconstrucao:
+print("Você entra na estranha construção...")
+def pergunta_cons_base():
+    print("\nVocê vê 3 caminhos possíveis...")
+    print("1 - Ir pelos esgotos")
+    print("2 - Ir pelo corredor externo de fiações elétricas")
+    print("3 - Pular a janela")
+
+
+def pergunta_cons_pergunta():
+    resposta = input("Escolha: ")
+
+    if resposta == "2":
+        print("\nApós levar alguns choques leves, consegue entrar sem ninguém perceber...")
+        print("\nVocê vê seu pokemon em uma pequena jaula...")
+        print("De fininho, você abre-a e o liberta!")
+        #ganha
+
+
+    elif resposta == "1":
+        print("\nVocê se perde nos esgotos escuros...")
+        print("Tente outra vez!\n")
+        pergunta_cons()
+    elif resposta == "3":
+        print("\nOs guardas te escutam e te pegam...")
+        print("Tente outra vez!\n")
+        pergunta_cons()
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        pergunta_cons()
+
+def pergunta_cons():
+    pergunta_cons_base()
+    pergunta_cons_pergunta()
+
+pergunta_cons()
+#caminhoconstrucaoFIM...........................................................
+
+
+#equipeDarkrai:
+print("\nUM GRUPO TE ENCOTRA!!! eles lançam um Darkrai fortissimo")
+def pergunta_equipe_base():
+    print("\nVocê persebe que só existem 2 alternativas possíveis...")
+    print("1 - LUTAR!!!!")
+    print("2 - CORRER!!!")
+
+def pergunta_equipe_pergunta():
+    resposta = input("ESCOLHA!: ")
+
+    if resposta == "2":
+        print("\nVocê se vira rápido e corre na direção contraria dos malfeitores!!!")
+        print("\nVê escadas de relance!")
+        print("Você desce as escadas velozmente deslizando pelos corrimãos!!!")
+        #ganha
+
+    elif resposta == "1":
+        print("\nO Darkrai é aterrozizante...")
+        print("Você não é forte o suficiente...")
+        print("\nTente outra vez!")
+        pergunta_equipe()
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        pergunta_equipe()
+
+def pergunta_equipe():
+    pergunta_equipe_base()
+    pergunta_equipe_pergunta()
+
+pergunta_equipe()
+
+print("Abrindo uma porta no último andar, encontra uma pedra de evolução brilhante em um altar estranho...")
+print("VOCÊ A ROUBA!!!")
+print("Eles chegam no andar, mas antes que possam fazer alguma coisa...")
+#equipeDarkraiFIM...............................................................
+
+#--------------------------------EvolucaoPedra----------------------------------
+def evo_charmander():
+    print("\nCharmander brilha intensamente...")
+    print("CHARMANDER EVOLUI DIRETO PARA CHARLIZARD EM UM PISCAR DE OLHOS!!!")
+
+def evo_squirtle():
+    print("\nSquirtle brilha intensamente...")
+    print("SQUIRTLE EVOLUI DIRETO PARA BLASTOISE EM UM PISCAR DE OLHOS!!!")
+
+def evo_bulbasauro():
+    print("\nBulbasauro brilha intensamente...")
+    print("BULBASSAURO EVOLUI DIRETO PARA VENOSSAURO EM UM PISCAR DE OLHOS!!!")
+
+if pokemon == "Charmander":
+    evo_charmander()
+elif pokemon == "Squirtle":
+    evo_squirtle()
+elif pokemon == "Bulbassauro":
+    evo_bulbasauro()
+
+print("\nSEU POKEMON EVOLUI PARA SUA FORMA DEFINITIVA!!!  NUNCA ESTEVE TÃO FORTE!!!")
+print("VOCÊ REVIDA COM TUDO!!!")
+
+#evolucaoPedraFIM...............................................................
+
+#---------------------------------evobatalha------------------------------------
+#Charmander:
+print("Darkrai tem resistência a ataques de longa distância!")
+
+def batalha_charlizard_base():
+    print("\nEscolha o ataque de Charlizard:")
+    print("1 - (Fogo): Erupção")
+    print("2 - (Normal): Take-Down")
+
+def batalha_charlizard_pergunta():
+    ataque = input("Escolha: ")
+    if ataque == "1":
+        print("\nErupção não foi efetivo!")
+        print("Tente novamente!\n")
+        batalha_charlizard()
+    elif ataque == "2":
+        print("\nTake-Down foi efetivo!")
+        print("\nDarkrai é derrotado pelo seu novo poder!!!")
+        print("\nVocê acaba de o conhecer, mas sente você e seu pokemon estão ligados por uma energia forte!!!")
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        batalha_charlizard()
+
+def batalha_charlizard():
+    batalha_charlizard_base()
+    batalha_charlizard_pergunta()
+#CharmanderFim
+
+
+#Squirtle:
+def batalha_blastoise_base():
+    print("\nEscolha o ataque de Blastoise:")
+    print("1 - (Água): Tsunami")
+    print("2 - (Normal): Take-Down")
+
+def batalha_blastoise_pergunta():
+    ataque = input("Escolha: ")
+    if ataque == "1":
+        print("\nTsunami não foi efetivo!")
+        print("Tente novamente!\n")
+        batalha_blastoise()
+    elif ataque == "2":
+        print("\nTake-Down foi efetivo!")
+        print("\nDarkrai é derrotado pelo seu novo poder!!!")
+        print("\nVocê acaba de o conhecer, mas sente você e seu pokemon estão ligados por uma energia forte!!!")
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        batalha_blastoise()
+
+def batalha_blastoise():
+    batalha_blastoise_base()
+    batalha_blastoise_pergunta()
+#SquirtleFim
+
+
+#Bulbassauro:
+def batalha_venossauro_base():
+    print("\nEscolha o ataque de Venossauro:")
+    print("1 - (Grama): Raio solar")
+    print("2 - (Normal): Take-Down")
+
+def batalha_venossauro_pergunta():
+    ataque = input("Escolha: ")
+    if ataque == "1":
+        print("\nRaio solar não foi efetivo!")
+        print("Tente novamente!\n")
+        batalha_venossauro()
+    elif ataque == "2":
+        print("\nTake-Down foi efetivo!")
+        print("\nDarkrai é derrotado pelo seu novo poder!!!")
+        print("\nVocê acaba de o conhecer, mas sente você e seu pokemon estão ligados por uma forte energia!!!")
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        batalha_venossauro()
+
+def batalha_venossauro():
+    batalha_venossauro_base()
+    batalha_venossauro_pergunta()
+#BulbassauroFim
+
+
+if pokemon == "Charmander":
+    batalha_charlizard()
+elif pokemon == "Squirtle":
+    batalha_blastoise()
+elif pokemon == "Bulbassauro":
+    batalha_venossauro()
+#evobatalhaFIM..................................................................
+
+
+#---------------------------------evobatalha2------------------------------------
+
+print("Logo após, eles lançam um Tyranitar fortíssimo!!!")
+
+#Charmander:
+def batalha_charlizard_base2():
+    print("\nEscolha o ataque de Charlizard:")
+    print("1 - (Fogo): Erupção")
+    print("2 - (Normal): Take-Down")
+
+def batalha_charlizard_pergunta2():
+    ataque = input("Escolha: ")
+    if ataque == "1":
+        print("\nErupção foi efetivo!!!")
+        print("\nTyranitar é derrotado pelo seu novo poder!!!")
+    elif ataque == "2":
+        print("\nTake-Down não foi efetivo!")
+        print("Tente novamente!\n")
+        batalha_charlizard2()
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        batalha_charlizard2()
+
+def batalha_charlizard2():
+    batalha_charlizard_base2()
+    batalha_charlizard_pergunta2()
+#CharmanderFim
+
+
+#Squirtle:
+def batalha_blastoise_base2():
+    print("\nEscolha o ataque de Blastoise:")
+    print("1 - (Água): Tsunami")
+    print("2 - (Normal): Take-Down")
+
+def batalha_blastoise_pergunta2():
+    ataque = input("Escolha: ")
+    if ataque == "1":
+        print("\nTsunami foi efetivo!!!")
+        print("\nTyranitar é derrotado pelo seu novo poder!!!")
+    elif ataque == "2":
+        print("\nTake-Down não foi efetivo!")
+        print("Tente novamente!\n")
+        batalha_blastoise2()
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        batalha_blastoise2()
+
+def batalha_blastoise2():
+    batalha_blastoise_base2()
+    batalha_blastoise_pergunta2()
+#SquirtleFim
+
+
+#Bulbassauro:
+def batalha_venossauro_base2():
+    print("\nEscolha o ataque de Venossauro:")
+    print("1 - (Grama): Raio solar")
+    print("2 - (Normal): Take-Down")
+
+def batalha_venossauro_pergunta2():
+    ataque = input("Escolha: ")
+    if ataque == "1":
+        print("\nRaio solar foi efetivo!!!")
+        print("\nTyranitar é derrotado pelo seu novo poder!!!")
+    elif ataque == "2":
+        print("\nTake-Down não foi efetivo!")
+        print("Tente novamente!\n")
+        batalha_venossauro2()
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        batalha_venossauro2()
+
+def batalha_venossauro2():
+    batalha_venossauro_base2()
+    batalha_venossauro_pergunta2()
+#BulbassauroFim
+
+
+if pokemon == "Charmander":
+    batalha_charlizard2()
+elif pokemon == "Squirtle":
+    batalha_blastoise2()
+elif pokemon == "Bulbassauro":
+    batalha_venossauro2()
+#evobatalha2FIM..................................................................
+
+
+#-----------------------------batalhagiovanni-----------------------------------
+print("\nVocê destrói a equipe maligna e chega a sala do chefe deles...\n")
+print("\nVocê encontra Giovanni!!!\n")
+
+def esc_gio_base():
+    print("\nELE LANÇA UM GIRATINA !!! QUE É IMUNE A QUALQUER TIPO DE ATAQUE ESPECIAL")
+    print("1 - LUTAR!!!")
+    print("2 - Pensar em outra alternativa...")
+
+
+def esc_gio_pergunta():
+    resposta = input("ESCOLHA!!!: ")
+
+    if resposta == "2":
+        print("\nVOCÊ CORRE NA DIREÇÃO DE GIOVANNI IGNORANDO GIRATINA!!!\n")
+        #ganha
+
+
+    elif resposta == "1":
+        print("\nGiratina te elimina antes de você conseguir reagir...")
+        print("Você não é forte o suficiente...\n")
+        esc_gio()
+    else:
+        print("\nInválido, voltando para a pergunta...\n")
+        esc_gio()
+
+
+def esc_gio():
+    esc_gio_base()
+    esc_gio_pergunta()
+
+esc_gio()
+
+print("\nAntes do Giratina conseguir te atacar, o seu pokemon se lança contra ele e os dois caem do prédio destruindo a janela...")
+print("Você rouba a pokebola original de Giovanni!")
+print("Antes de caírem você consegue recuperar os 2 pokemons fazendo-os entrarem de volta em suas pokebolas...")
+#batalhagiovanniFIM.............................................................
+
+
+#decisaofinal:
+def pergunta_final_base():
+    print("\nAgora você possui o poder para tomar uma decisão muito importante...")
+    print("1 - Final Heroico")
+    print("2 - Final Anti-heroi")
+    print("3 - Final Maligno")
+
+
+def pergunta_final_pergunta():
+    resposta = input("Escolha: ")
+
+    if resposta == "1":
+        print("\n: ", player, "o poupa, acaba com toda a maldade na região e cela o monstro Giratina, assim se tornando uma lenda na região...\n")
+        #FINAL_heroico
+
+
+    elif resposta == "2":
+        print("\n: ", player, " o derrota e após acabar com a organização maligna, mantém o poder da rocha e do pokemon maligno para si...\n")
+        #FINAL_anti-heroi
+
+
+    elif resposta == "3":
+        print("\n: Após elimina-lo, ", player, " toma o seu trono, transformando-se no treinador mais poderoso, temido e vil de todos... ")
+        #FINAL_maligno
+
+    else:
+        print("\nInválido, já tá no fim do jogo cara, responde certinho!\n")
+        pergunta_final()
+
+
+def pergunta_final():
+    pergunta_final_base()
+    pergunta_final_pergunta()
+
+pergunta_final()
+#decisaofinalFIM................................................................
+
+print("\nFIM\n")
+print("\nObrigado por jogar", player, "!\n")
